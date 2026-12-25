@@ -2,6 +2,7 @@ import "./globals.css";
 import Script from "next/script";
 import type { Metadata } from "next";
 import ChristmasDecor from "../components/ChristmasDecor";
+import ChristmasScenery from "../components/ChristmasScenery";
 
 export const metadata: Metadata = {
   title: "Excel Pro GH | Kenny Murray - 7 Systems - Ghana",
@@ -60,6 +61,7 @@ export default function RootLayout({
 
       <body className="bg-white text-[#070f26]">
         <ChristmasDecor />
+        <ChristmasScenery />
         {children}
       </body>
     </html>
